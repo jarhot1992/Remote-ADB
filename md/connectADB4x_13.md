@@ -65,8 +65,8 @@ For manual USB-to-TCP/IP setup, follow [the command-line steps](#steps).
 
 ## Port and Local-Connection Notes
 
-`adb tcpip 5555` enables the device's traditional TCP/IP listener. For a remote device, use its network IP address; for the legacy app's **local connection**, use `127.0.0.1:5555` after ADB is enabled and keep pairing disabled. See [the local-mode FAQ](tutorials.md#how-to-use-this-app-locally).
+`adb tcpip 5555` enables the device's traditional TCP/IP listener. For a remote device, use its network IP address; for the legacy app's **local connection**, use `127.0.0.1:5555` after ADB is enabled and keep pairing disabled. For more help with local connections, see the [FAQ](https://nextaix.com/adb-help#faq).
 
 Android 11+ wireless pairing is a different workflow: use the pairing and connection ports shown on the device rather than assuming `5555`. See [the pairing guide](connectADB11_13.md) and [official ADB documentation](https://developer.android.com/tools/adb).
 
-[All tutorials and FAQ](tutorials.md#how-to-open-and-connect-adb) · [Back to Remote-ADB](../README.md)
+[All connection tutorials](tutorials.md#how-to-open-and-connect-adb) · [FAQ](https://nextaix.com/adb-help#faq) · [Back to Remote-ADB](../README.md)

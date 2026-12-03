@@ -80,8 +80,8 @@ To set up ADB manually, follow the steps below.
 
 ## Connect from the App
 
-The command `adb tcpip 5555` enables the device's TCP/IP listener on port `5555`. Continue with [Connect ADB](connectADB4x_13.md), using the device's network address for remote access or the [legacy local-mode settings](tutorials.md#how-to-use-this-app-locally).
+The command `adb tcpip 5555` enables the device's TCP/IP listener on port `5555`. For remote connections, follow [Connect ADB](connectADB4x_13.md) and use the device's network address. For local connections, see the [FAQ](https://nextaix.com/adb-help#faq).
 
 For Android 11+ wireless pairing, use [the separate wireless debugging setup](openMobileADB11_13.md). Its pairing and connection ports come from the device screen, not this `5555` example. See [official ADB documentation](https://developer.android.com/tools/adb).
 
-[All tutorials and FAQ](tutorials.md#how-to-open-and-connect-adb) · [Back to Remote-ADB](../README.md)
+[All connection tutorials](tutorials.md#how-to-open-and-connect-adb) · [FAQ](https://nextaix.com/adb-help#faq) · [Back to Remote-ADB](../README.md)

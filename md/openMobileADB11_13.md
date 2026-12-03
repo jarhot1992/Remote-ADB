@@ -58,4 +58,4 @@ Continue with [Pair and connect ADB](connectADB11_13.md). Read the pairing IP ad
 
 The original illustrated steps retain USB debugging. Android's current wireless debugging setup is documented separately in the [official ADB guide](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi). DroidKit's newer methods are in the [video table](tutorials.md#connection-videos).
 
-[All tutorials and FAQ](tutorials.md#how-to-open-and-connect-adb) · [Back to Remote-ADB](../README.md)
+[All connection tutorials](tutorials.md#how-to-open-and-connect-adb) · [FAQ](https://nextaix.com/adb-help#faq) · [Back to Remote-ADB](../README.md)

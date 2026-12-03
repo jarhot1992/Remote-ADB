@@ -62,4 +62,4 @@ The original setup uses `adb tcpip 5555` to enable TCP/IP access. Continue with 
 
 For devices offering wireless debugging, consult the [official ADB documentation](https://developer.android.com/tools/adb) for applicable Android TV versions and setup. The phone screenshots in the legacy pairing guide do not establish that every TV supports that method.
 
-[All tutorials and FAQ](tutorials.md#how-to-open-and-connect-adb) · [Back to Remote-ADB](../README.md)
+[All connection tutorials](tutorials.md#how-to-open-and-connect-adb) · [FAQ](https://nextaix.com/adb-help#faq) · [Back to Remote-ADB](../README.md)

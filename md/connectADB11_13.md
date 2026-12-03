@@ -15,7 +15,7 @@ If you used [Open Wireless Debugging (ADB USB to Wi-Fi)](https://github.com/jarh
 - This illustrated legacy setup **generally requires two Android phones**.
 - Menu names can differ between models and firmware.
 - The phones must be able to reach each other over the local Wi-Fi network.
-- **Legacy local-mode warning:** If you use local ADB in the legacy app, do not use pairing mode. For local mode, follow [the traditional connection guide](connectADB4x_13.md). The [no-PC FAQ](tutorials.md#i-dont-have-a-pc-how-can-i-use-this-application-locally) retains the original pairing-then-TCP/IP workflow.
+- **Legacy local-mode warning:** If you use local ADB in the legacy app, do not use pairing mode. For local mode, follow [the traditional connection guide](connectADB4x_13.md). For help connecting without a PC, see the [FAQ](https://nextaix.com/adb-help#faq).
 
 ## Steps
 
@@ -58,4 +58,4 @@ The port in **Pair device with pairing code** is used for pairing. The main **Wi
 
 See [official ADB wireless debugging instructions](https://developer.android.com/tools/adb#connect-to-a-device-over-wi-fi). For newer DroidKit connection methods and interfaces, use the [video tutorials](tutorials.md#connection-videos).
 
-[All tutorials and FAQ](tutorials.md#how-to-open-and-connect-adb) · [Back to Remote-ADB](../README.md)
+[All connection tutorials](tutorials.md#how-to-open-and-connect-adb) · [FAQ](https://nextaix.com/adb-help#faq) · [Back to Remote-ADB](../README.md)

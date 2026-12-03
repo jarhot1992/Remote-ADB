@@ -95,7 +95,7 @@ This list covers the legacy app. Features vary by app edition, release, Android 
 12. **System information:** view device and system details.
 13. **Property information:** inspect Android system properties.
 
-The original feature list includes application downloads and APK installation. Availability varies by release. See [the original APK FAQ](md/tutorials.md#why-is-backing-up-apk-and-installing-apk-not-supported-now) for backup and installation restrictions in later legacy releases. For the current DroidKit app, see [DroidKit's complete feature set](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit#complete-feature-set).
+The original feature list includes application downloads and APK installation. Availability varies by release. See [the FAQ](https://nextaix.com/adb-help#faq) for backup and installation restrictions in later legacy releases. For the current DroidKit app, see [DroidKit's complete feature set](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit#complete-feature-set).
 
 <a id="why-keep-this-toolbox-at-hand"></a>
 
@@ -113,7 +113,7 @@ The original feature list includes application downloads and APK installation. A
 
 <a id="if-the-application-is-not-working-please-make-sure-to-refer-to-the-following-tutorial-if-you-are-a-beginner-or-using-this-application-for-the-first-time-please-make-sure-to-refer-to-the-following-tutorial-if-you-have-any-questions-please-refer-to-the-following-faq-or-contact-us-via-email-colorboxguestservicegmailcom"></a>
 
-Setting up ADB for the first time? Pick the guide that matches your device and connection method. If you're stuck, check the FAQ below or [get in touch](#feedback).
+Setting up ADB for the first time? Pick the guide that matches your device and connection method. If you're stuck, check the [FAQ](https://nextaix.com/adb-help#faq) or [get in touch](#feedback).
 
 <a id="tutorials-how-to-open-and-connect-adb"></a>
 
@@ -138,9 +138,8 @@ The five videos from the DroidKit docs show local Shizuku and both local and rem
 
 ### FAQ and Current Documentation
 
-- [All 31 legacy FAQ answers](md/tutorials.md#faq-directory), including pairing, local connections, library selection, permissions, and APK restrictions.
+- [Frequently asked questions](https://nextaix.com/adb-help#faq)
 - [DroidKit documentation](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit)
-- [Current DroidKit FAQ](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit/blob/main/md/FAQ.md)
 - [Current DroidKit text connection guide](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit/blob/main/md/ConnectADBText.md)
 - [DroidKit release notes](https://github.com/jarhot1992/DroidKit-ADB-Terminal-Toolkit/blob/main/md/Changelog.md)
 
