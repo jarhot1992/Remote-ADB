@@ -1,0 +1,1369 @@
+{
+  "source": "https://nextaix.com/adb-help",
+  "sourceCommit": "63290ff966989e9e2a024e13fe7e1133261fb42c",
+  "copiedAt": "2026-12-10",
+  "locales": [
+    {
+      "locale": "en",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "ar",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "de",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "el",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "es",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "fil",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "fr",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "he",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "hi",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "id",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "it",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "ja",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "ko",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "nl",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "pl",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "pt-BR",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "pt-PT",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "ru",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "th",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "tr",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "vi",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "zh-CN",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "zh-HK",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    },
+    {
+      "locale": "zh-TW",
+      "faq": 42,
+      "tutorials": 7,
+      "videos": 5
+    }
+  ],
+  "coverageGaps": 0,
+  "websiteDocuments": 241,
+  "websiteImages": 23,
+  "legacyImages": 15,
+  "validation": {
+    "documentsChecked": 502,
+    "localReferencesChecked": 17796,
+    "sharedFilesChecked": 285,
+    "faqEntriesComparedToRenderedText": 1008,
+    "tutorialSectionsComparedToRenderedText": 696,
+    "deviceCasesComparedWithinOwnGroup": 2568,
+    "sourceVisibleStringsCompared": 49704,
+    "sourceLinkDestinationsCompared": 11064,
+    "verifiedRestoredOutlineLinksPerRepository": 480,
+    "verifiedHistoricalAliasesPerRepository": 48,
+    "literalEmphasisMarkers": 0,
+    "semanticMismatches": 0,
+    "sourceCommit": "63290ff966989e9e2a024e13fe7e1133261fb42c",
+    "renderedPages": 40,
+    "narrowViewportChecks": 4,
+    "repositoryNavigationChecks": 2,
+    "brokenImages": 0,
+    "pageOverflow": 0,
+    "githubRenderingScope": "Synthetic minimal GFM examples only; repository documents were not sent.",
+    "semanticComparisonScope": "One complete language set, with byte-identical shared files verified in both repositories."
+  },
+  "organization": {
+    "format": "GitHub Flavored Markdown",
+    "languagesPerRepository": 24,
+    "faqEntriesChecked": 2016,
+    "tutorialsChecked": 336,
+    "videoEntriesChecked": 240,
+    "previewInjectedControls": 0,
+    "preservedExplicitAnchors": 16120
+  },
+  "scope": {
+    "mode": "Additive documentation",
+    "existingFaqAndTutorialFilesRestored": 8,
+    "readmeLinksAdded": 2,
+    "existingDocumentationUnchanged": true,
+    "websiteUnchanged": true
+  },
+  "previousSourceCommit": "e22183b51b74bbd7920e3497df50d440c9e4b5be",
+  "synchronizedAt": "2026-12-10",
+  "latestSynchronization": {
+    "sourceCommit": "63290ff966989e9e2a024e13fe7e1133261fb42c",
+    "previousSourceCommit": "e22183b51b74bbd7920e3497df50d440c9e4b5be",
+    "addedLanguages": [
+      {
+        "locale": "ar",
+        "name": "العربية"
+      },
+      {
+        "locale": "th",
+        "name": "ภาษาไทย"
+      },
+      {
+        "locale": "fil",
+        "name": "Filipino"
+      },
+      {
+        "locale": "vi",
+        "name": "Tiếng Việt"
+      }
+    ],
+    "sourceTextCorrections": 11,
+    "updatedReferenceOccurrences": 360,
+    "updatedExistingDocumentsPerRepository": 48,
+    "newDocumentsPerRepository": 40
+  },
+  "fullReview": {
+    "sourceCommit": "63290ff966989e9e2a024e13fe7e1133261fb42c",
+    "fixes": {
+      "changedDocumentsPerRepository": 39,
+      "changed": [
+        "md/help/ar/FAQ.md",
+        "md/help/ar/android-tv.md",
+        "md/help/ar/device-debugging-restrictions.md",
+        "md/help/ar/remote-connection.md",
+        "md/help/th/device-debugging-restrictions.md",
+        "md/help/fil/device-debugging-restrictions.md",
+        "md/help/vi/device-debugging-restrictions.md",
+        "md/help/nl/device-debugging-restrictions.md",
+        "md/help/he/device-debugging-restrictions.md",
+        "md/help/el/device-debugging-restrictions.md",
+        "md/help/hi/device-debugging-restrictions.md",
+        "md/help/de/device-debugging-restrictions.md",
+        "md/help/zh-TW/device-debugging-restrictions.md",
+        "md/help/ru/device-debugging-restrictions.md",
+        "md/help/pl/device-debugging-restrictions.md",
+        "md/help/id/device-debugging-restrictions.md",
+        "md/help/zh-HK/device-debugging-restrictions.md",
+        "md/help/en/device-debugging-restrictions.md",
+        "md/help/zh-CN/device-debugging-restrictions.md",
+        "md/help/ko/FAQ.md",
+        "md/help/ko/android-tv.md",
+        "md/help/ko/device-debugging-restrictions.md",
+        "md/help/ko/local-connection.md",
+        "md/help/ko/open-wireless-debugging.md",
+        "md/help/ko/remote-connection.md",
+        "md/help/ko/usb-debugging.md",
+        "md/help/ja/FAQ.md",
+        "md/help/ja/android-tv.md",
+        "md/help/ja/device-debugging-restrictions.md",
+        "md/help/ja/local-connection.md",
+        "md/help/ja/open-wireless-debugging.md",
+        "md/help/ja/remote-connection.md",
+        "md/help/ja/usb-debugging.md",
+        "md/help/es/device-debugging-restrictions.md",
+        "md/help/fr/device-debugging-restrictions.md",
+        "md/help/tr/device-debugging-restrictions.md",
+        "md/help/pt-PT/device-debugging-restrictions.md",
+        "md/help/pt-BR/device-debugging-restrictions.md",
+        "md/help/it/device-debugging-restrictions.md"
+      ],
+      "emphasisFilesPerRepository": 18,
+      "emphasisFiles": [
+        "md/help/ar/FAQ.md",
+        "md/help/ar/android-tv.md",
+        "md/help/ar/device-debugging-restrictions.md",
+        "md/help/ar/remote-connection.md",
+        "md/help/ko/FAQ.md",
+        "md/help/ko/android-tv.md",
+        "md/help/ko/device-debugging-restrictions.md",
+        "md/help/ko/local-connection.md",
+        "md/help/ko/open-wireless-debugging.md",
+        "md/help/ko/remote-connection.md",
+        "md/help/ko/usb-debugging.md",
+        "md/help/ja/FAQ.md",
+        "md/help/ja/android-tv.md",
+        "md/help/ja/device-debugging-restrictions.md",
+        "md/help/ja/local-connection.md",
+        "md/help/ja/open-wireless-debugging.md",
+        "md/help/ja/remote-connection.md",
+        "md/help/ja/usb-debugging.md"
+      ],
+      "emphasisTextNodesFixedPerRepository": 104,
+      "emphasisSpansFixedPerRepository": 111,
+      "bookmarkAliasesAddedPerRepository": 48,
+      "outlineLinksAddedPerRepository": 480,
+      "pdfReferencesReplacedPerRepository": 24,
+      "pdfOverride": {
+        "from": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_6.0_JP_UG.pdf#page=20",
+        "to": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_7.1.1_JP_UG_202610602.pdf#page=21",
+        "reason": "Original URL returned HTTP 404; replacement is linked by the official Kyocera Device Control page."
+      }
+    },
+    "githubSamples": {
+      "verificationScope": "Synthetic minimal GFM examples only; repository documents were not sent.",
+      "boldBoundaryExamples": 3,
+      "rtlContainer": true,
+      "ltrContainer": true,
+      "customAnchor": true
+    },
+    "externalLinks": {
+      "urlsChecked": 203,
+      "accessibleOnInitialCheck": 129,
+      "confirmedBrokenLinksRepaired": 1,
+      "unconfirmed": 73,
+      "notes": "HTTP 403, HTTP 429, timeouts and connection failures are inconclusive; these source references were retained.",
+      "results": [
+        {
+          "url": "https://youtube.com/shorts/PPmwlESYqkw",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://youtube.com/shorts/5k7PbHxuu_8",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://youtube.com/shorts/ePioznkFEVg",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_JjpbufTMew",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://youtube.com/shorts/07cEMJ6YHII",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.nextaix.androidtoolbox",
+          "status": "unconfirmed",
+          "reason": "TypeError"
+        },
+        {
+          "url": "https://youtube.com/shorts/zF-EuqXL35c",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/adb#wireless",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/adb",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/releases/platform-tools",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/training/data-storage/manage-all-files",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/photos/answer/9343482",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/files/answer/10607740",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/android/answer/2819582",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/googleplay/android-developer/answer/12085295",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/guide/app-bundle/",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/accounts/answer/6294825",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://firebase.google.com/docs/crashlytics/troubleshooting",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/droidkit/privacy",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/ar/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.home-assistant.io/integrations/androidtv/#device-preparation",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://www.home-assistant.io/integrations/androidtv/"
+        },
+        {
+          "url": "https://helpguide.sony.net/tv/nusltn3/v1/en-003/contents/TP1002274403.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nvidia.custhelp.com/app/answers/detail/a_id/4367/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.amazon.com/docs/vega/0.22/vda-over-tcpip",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.home-assistant.io/integrations/androidtv/#adb-troubleshooting",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://www.home-assistant.io/integrations/androidtv/"
+        },
+        {
+          "url": "https://developer.amazon.com/docs/fire-tv/fire-tv-edition-faq",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.home-assistant.io/integrations/androidtv/#device-unavailable",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://www.home-assistant.io/integrations/androidtv/"
+        },
+        {
+          "url": "https://aurzen.com/pages/aurzen-boom-air-projector-help-center",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://digprjsurvey.amazon.co.uk/csad/help/node/G7J66VJEVDY8EX9X",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/android/answer/6088915",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/android/answer/7663172",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://store.bigme.vip/pages/hibreak-pro-landing-page",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.asus.com/global/support/faq/1050184/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.boox.com/653d4/bf180/f6bee",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://shop.boox.com/products/noteair3",
+          "status": "unconfirmed",
+          "httpStatus": 429
+        },
+        {
+          "url": "https://store.bigme.vip/products/bigme-hibreak-pro-color-6-e-ink-eye-friendly-smartphone-with-4g-5g-connection",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.fairphone.com/hc/en-us/articles/18682800465169-Fairphone-5-release-notes",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.au.com/content/dam/au-com/support/service/mobile/guide/manual/arrows_we2/pdf/arrows_we2_torisetsu_shousai_android_16_cb1c87831b462646.pdf",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.fairphone.com/hc/en-us/articles/9979180437393-How-long-will-my-Fairphone-receive-software-and-security-updates",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://developer.amazon.com/docs/fire-tablets/connecting-adb-to-device",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://doc.e.foundation/devices/FP5/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://source.android.com/docs/automotive/security/secure_dev_options",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://source.android.com/docs/core/architecture/bootloader/fastbootd",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/pixelphone/answer/6187458",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/about/versions/17/qpr1/release-notes#top-issues-fixed-in-beta-4-june-2026",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/pixelphone/answer/2819519",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/pixelphone/answer/16444475",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://blog.google/security/whats-new-in-android-security-privacy-2026/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/global/support/content/en-us00410040/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/cn/support/content/zh-cn00410040/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/google/play/requirements/64-bit",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://www.honor.com/cn/support/content/zh-cn00406916/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/de/support/phones/honor-magic8-pro/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/cn/support/content/zh-cn00409806/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/cn/privacy/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/cn/support/content/zh-cn00759892/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.honor.com/mea/support/content/en-us00409806/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn00407281/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15997564/",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://consumer.huawei.com/cn/support/search/?from=knowledge"
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16092083/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/pixelphone/answer/9280079",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.huawei.com/consumer/en/doc/tools-guides/prerequisites-0000001629966946/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16061787/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.huawei.com/consumer/en/doc/harmonyos-guides/hdc/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://support.google.com/pixelphone/answer/15738422",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://consumer.huawei.com/en/support/content/en-us00801768/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/android/answer/16778864",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15758715/",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://consumer.huawei.com/cn/support/search/?from=knowledge"
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16049799/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://consumer.huawei.com/uk/support/content/en-gb15973394/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://consumer.huawei.com/en/support/content/en-us15850065/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.infinixmobility.com/xos/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/service/mdm/dcapp/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Legion_Tab/Legion_Tab_Spec.pdf#page=1",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Legion_Tab/Legion_Tab_Spec.pdf"
+        },
+        {
+          "url": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_7.1.1_JP_UG_202610602.pdf#page=21",
+          "previousUrl": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_6.0_JP_UG.pdf#page=20",
+          "status": "repaired",
+          "previousHttpStatus": 404,
+          "httpStatus": 200,
+          "evidence": "Linked by the official Kyocera Device Control page; debugging restrictions are on PDF page 21."
+        },
+        {
+          "url": "https://consumer.huawei.com/ca/support/content/en-us00781007/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/3473/13/na/en-us/CG1542955260.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/5514/14/na/en-us/CG1542955260.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/3659/16/global/en-us/CG1542955260.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/5514/14/pdf/help-motorola-razr-2024-14-na-en-gb.pdf#page=66",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://help.motorola.com/hc/5514/14/pdf/help-motorola-razr-2024-14-na-en-gb.pdf"
+        },
+        {
+          "url": "https://consumer.huawei.com/en/support/content/en-us00698619/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.oppo.com/en/answer/?aid=neu7554",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/7178/16/global/es-us/CGT1811062324.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.oppo.com/en/answer/?aid=neu4380",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn16074833/",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://help.motorola.com/hc/3657/16/global/en-us/CGjcb703131450.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://privacy.mi.com/security-pad-global/en_US/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.realme.com/in/realme-ui-4",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-168765/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-569519/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://help.motorola.com/hc/7144/15/global/en-us/index.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://docs.samsungknox.com/admin/knox-guard/how-to-guides/manage-devices/block-and-unblock-adb-command-and-developer-mode/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://news.samsung.com/us/samsungs-one-ui-8-expands-more-galaxy-devices/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10003636/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10001639/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10002521/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/knox-service-plugin/release-notes/26-08/#configure-auto-blocker",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://docs.samsungknox.com/admin/knox-platform-for-enterprise/knox-service-plugin/release-notes/26-08/"
+        },
+        {
+          "url": "https://help.motorola.com/hc/3535/16/global/en-us/CG2007980805.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10002889/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007275/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/ca/support/mobile-devices/galaxy-phone-sleeping-apps/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://galaxystore.samsung.com/detail/com.samsung.android.rampart?langCd=ko",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://apps.galaxyappstore.com/detail/com.samsung.android.rampart?langCd=ko"
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10001374/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/ie/support/model/SM-G990BLVDEUA/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10003675/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://docs.samsungknox.com/admin/knox-manage/new-console/references/android-policies/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/studio/run/device#device-mirroring",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://help.redmagic.gg/hc/en-us/articles/54937952274969-REDMAGIC-9S-Pro",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://www.samsung.com/us/support/answer/ANS10001650/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://sonimtech.com/hubfs/Sonim/phones__xp-pro/SonimXPPro_UG_ATT_v2.0_20260408_EN_FINAL.pdf#page=47",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://sonimtech.com/hubfs/Sonim/phones__xp-pro/SonimXPPro_UG_ATT_v2.0_20260408_EN_FINAL.pdf"
+        },
+        {
+          "url": "https://www.samsung.com/us/support/troubleshoot/TSG10005233/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.samsung.com/in/support/mobile-devices/one-ui-software-update/",
+          "status": "unconfirmed",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://sonimtech.com/hubfs/Sonim/phones__xp-pro-thermal/SonimXPProThermal_UG_ATT_v2.02_20260701_EN_FINAL-1.pdf",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.samsung.com/samsung-dex/testing.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://sharpmobile.zendesk.com/hc/ja/articles/24727176637081",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://sharpmobile.zendesk.com/hc/ja/articles/24727176637081--AQUOS-sense8-%E9%9B%BB%E6%B1%A0%E3%81%AE%E6%B6%88%E8%B2%BB%E3%82%92%E6%8A%91%E3%81%88%E3%82%8B%E3%81%AB%E3%81%AF-%E9%95%B7%E3%82%A8%E3%83%8D%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81"
+        },
+        {
+          "url": "https://www.unihertz.com/products/jelly-2",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.unihertz.com/products/jelly-star",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://kefu.vivo.com.cn/robot/imgmsgData/4ec81ca5ab19401687347b14173c9608/index_1.html?t=1",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://aikefu.vivo.com.cn/imgtextdata/ssr/imagetext/4ec81ca5ab19401687347b14173c9608",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.vivo.com.cn/vivo/param/s18",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://helpguide.sony.net/mobile/xperia-1m7/v1/en/contents/stamina_mode.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://helpguide.sony.net/mobile/xperia-1m6/v1/en/contents/stamina_mode.html",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-507670/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/product/xiaomi-14t/specs/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-503361/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.sony.com/electronics/support/articles/SX187901",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/uk/support/faq/details/KA-639845/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.tcl.com/repairsreplacements-flip/tcl-flip-go-eol-service-and-support",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.mi.com/global/support/faq/details/KA-484739/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://calyxos.org/news/2025/02/20/usb-restriction-fp5-security/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://calyxos.org/docs/guide/getting-started/#datura-firewall-guide",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://calyxos.org/docs/guide/getting-started/"
+        },
+        {
+          "url": "https://grapheneos.org/features#network-permission-toggle",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://grapheneos.org/features"
+        },
+        {
+          "url": "https://calyxos.org/docs/guide/faq/#why-is-my-usb-device-not-working",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://calyxos.org/docs/guide/faq/"
+        },
+        {
+          "url": "https://grapheneos.org/faq#file-transfer",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://grapheneos.org/faq"
+        },
+        {
+          "url": "https://www.asus.com/us/support/faq/1044821/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/work/managed-profiles",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/privacy-and-security/local-network-permission",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/develop/ui/compose/notifications/notification-permission",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/about/versions/15/behavior-changes-all",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/reference/android/os/UserManager#DISALLOW_DEBUGGING_FEATURES",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/families/answer/18753591",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/reference/android/view/WindowManager.LayoutParams#FLAG_SECURE",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://source.android.com/docs/devices/admin/multi-user-testing#device-paths",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://github.com/jarhot1992/adb-usb-to-wifi/releases/tag/v1.0.6",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/google/play/app-updates",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/about/versions/14/behavior-changes-all#minimum-target-api-level",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/guide/app-bundle#other_considerations",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/downloads/open-adb-tcpip-5555/1.0.6/Open-Wireless-Debugging-1.0.6-windows.zip",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://github.com/jarhot1992/adb-usb-to-wifi",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/downloads/open-adb-tcpip-5555/1.0.6/Open-Wireless-Debugging-1.0.6-linux-x64.tar.xz",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/downloads/open-adb-tcpip-5555/1.0.6/Open-Wireless-Debugging-1.0.6-macos-x64.zip",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/downloads/open-adb-tcpip-5555/1.0.6/Open-Wireless-Debugging-1.0.6-macos-arm64.zip",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.apple.com/102445",
+          "status": "accessible",
+          "httpStatus": 200,
+          "redirectedTo": "https://support.apple.com/en-us/102445"
+        },
+        {
+          "url": "https://nextaix.com/downloads/open-adb-tcpip-5555/1.0.6/Open-Wireless-Debugging-1.0.6-linux-arm64.tar.xz",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://www.chromium.org/chromium-os/chrome-os-systems-supporting-adb-debugging-over-usb/",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/googleplay/answer/2812853",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://docs.waydro.id/faq/using-adb-with-waydroid",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/studio/run/oem-usb",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/studio/run/device#setting-up",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/releases/platform-tools#3602_sep_2025",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developers.google.com/chromeos/app-development/develop/deploying-apps#enable-adb-debug",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/de/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/el/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/es/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/fil/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developers.google.com/chromeos/app-development/develop/deploying-apps#connect-to-adb-over-a-network",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/hi/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/fr/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/he/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/id/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/studio/debug/dev-options",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/ja/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/ko/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/nl/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/pl/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/it/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/ru/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/pt-br/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/tr/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/th/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/vi/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/pt-pt/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://developer.android.com/studio/releases/platform-tools",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/adb?hl=zh-cn#wireless",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/tools/adb?hl=zh-cn",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/photos/answer/9343482?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/files/answer/10607740?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/android/answer/2819582?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/zh-cn/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.apple.com/zh-cn/102445",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/accounts/answer/9924802?co=GENIE.Platform%3DAndroid&hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://nextaix.com/zh-hk/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://nextaix.com/zh-tw/adb-help",
+          "status": "accessible",
+          "httpStatus": 200
+        },
+        {
+          "url": "https://support.google.com/accounts/answer/6294825?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/android/answer/6088915?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/android/answer/7663172?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://support.google.com/googleplay/answer/2812853?hl=zh-Hans",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        },
+        {
+          "url": "https://developer.android.com/studio/debug/dev-options?hl=zh-cn",
+          "status": "unconfirmed",
+          "reason": "TimeoutError"
+        }
+      ],
+      "scope": "Added help documentation; unchanged original documents are outside this external-link audit."
+    }
+  },
+  "sourceLinkOverrides": [
+    {
+      "from": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_6.0_JP_UG.pdf#page=20",
+      "to": "https://www.kyocera.co.jp/prdct/telecom/office/phone/app-service/DC_App_7.1.1_JP_UG_202610602.pdf#page=21",
+      "reason": "Original URL returned HTTP 404; replacement is linked by the official Kyocera Device Control page."
+    }
+  ],
+  "finalization": {
+    "verifiedOn": "2026-12-11",
+    "readmeEntry": "[**ADB Connection Guides & FAQ**](md/help/README.md) — Step-by-step guides to help you connect your phone, tablet, or TV using ADB. Includes wireless debugging setup and answers to common questions.",
+    "readmeInlineLanguageList": false,
+    "languageIndex": "md/help/README.md",
+    "originalDocumentationUnchanged": true,
+    "websiteUnchanged": true,
+    "entryPreviewChecks": 4,
+    "repositoryNavigationChecks": 2,
+    "committed": false,
+    "pushed": false
+  }
+}

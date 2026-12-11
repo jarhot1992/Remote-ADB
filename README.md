@@ -4,6 +4,8 @@
 
 Run ADB commands, manage apps, transfer files, take screenshots, and control Android TV from your phone.
 
+[**ADB Connection Guides & FAQ**](md/help/README.md) — Step-by-step guides to help you connect your phone, tablet, or TV using ADB. Includes wireless debugging setup and answers to common questions.
+
 ## Download
 
 - [ADB Shell - Debug Toolbox Pro](https://play.google.com/store/apps/details?id=com.github.superadb)
